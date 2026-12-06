@@ -1,0 +1,37 @@
+# Digital Electronics
+
+This section records my digital logic concepts, circuit simulations, observations, and practice exercises using **Logisim Evolution**.
+
+## Learning Topics
+- Number systems and binary arithmetic
+- Logic gates and Boolean algebra
+- NAND/NOR implementations and logic simplification
+- Half adders and full adders
+- Multiplexers and demultiplexers
+- Encoders and decoders
+- Latches and flip-flops
+- Registers and counters
+- Finite State Machines (FSMs)
+
+## Planned Practical Exercises
+| Exercise | What I will practise | Status |
+|---|---|---|
+| Basic logic gates | Build and verify AND, OR, NOT, NAND, NOR, XOR, and XNOR | Planned |
+| Half and full adders | Build circuits and verify truth tables | Planned |
+| 4-bit ripple-carry adder | Connect four full-adder stages and test inputs | Planned |
+| Multiplexer | Implement and test a 4:1 MUX | Planned |
+| Counters | Design and simulate a simple counter | Planned |
+| Traffic-light controller | Model a simple FSM | Planned |
+
+## Tool
+- [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution)
+
+## Experiment Documentation
+For each exercise, I plan to include:
+- Objective and underlying concept
+- Circuit diagram or `.circ` file
+- Truth table and test cases
+- Simulation screenshots
+- Observations, debugging notes, and conclusion
+
+*Status labels describe my actual progress; planned exercises are not claimed as completed.*
