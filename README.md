@@ -13,6 +13,11 @@ My learning focus areas are **Digital Electronics, Embedded Systems & IoT, PCB D
 | [03 - PCB Design](03-PCB-Design/README.md) | Schematics, footprints, PCB layout, routing, ERC, DRC, and Gerber files | KiCad |
 | [04 - VLSI & Chip Design](04-VLSI-Chip-Design/README.md) | Verilog, testbenches, simulation, synthesis, and digital design flow | EDA Playground, Icarus Verilog, GTKWave |
 
+## Current Progress
+
+- **Digital Electronics:** Completed AND, OR, and NOT gate practice in Logisim Evolution. [View the experiment notes](01-Digital-Electronics/01-Basic-Logic-Gates/README.md).
+- Other roadmap exercises remain planned until completed and documented.
+
 ## Repository Structure
 
 ```text
