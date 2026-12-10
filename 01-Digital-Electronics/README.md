@@ -13,10 +13,12 @@ This section records my digital logic concepts, circuit simulations, observation
 - Registers and counters
 - Finite State Machines (FSMs)
 
-## Planned Practical Exercises
-| Exercise | What I will practise | Status |
+## Progress
+
+| Exercise | What I practised | Status |
 |---|---|---|
-| Basic logic gates | Build and verify AND, OR, NOT, NAND, NOR, XOR, and XNOR | Planned |
+| [Basic logic gates — AND, OR, NOT](01-Basic-Logic-Gates/README.md) | Built and verified the three basic gates in Logisim Evolution | Completed |
+| Remaining logic gates | NAND, NOR, XOR, and XNOR | Planned |
 | Half and full adders | Build circuits and verify truth tables | Planned |
 | 4-bit ripple-carry adder | Connect four full-adder stages and test inputs | Planned |
 | Multiplexer | Implement and test a 4:1 MUX | Planned |
@@ -34,4 +36,4 @@ For each exercise, I plan to include:
 - Simulation screenshots
 - Observations, debugging notes, and conclusion
 
-*Status labels describe my actual progress; planned exercises are not claimed as completed.*
+*Status labels describe my actual progress. Circuit files and screenshots will be linked when added.*
