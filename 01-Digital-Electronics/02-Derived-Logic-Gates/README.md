@@ -9,6 +9,11 @@ To construct NAND, NOR, XOR, and XNOR gates in Logisim Evolution, understand the
 ## Software
 - Logisim Evolution v5.1.0
 
+## Circuit File
+[Download/open the actual Logisim Evolution circuit](Week1-Derived-Gates.circ)
+
+This native `.circ` file was supplied by the user and committed to the project. Open it with Logisim Evolution v5.1.0 to inspect and simulate the four gates.
+
 ## Concepts and Truth Tables
 
 ### 1. NAND Gate
@@ -78,7 +83,7 @@ Latest Logisim Evolution screenshot supplied on 17 December 2026:
 - Two input pins and one output pin per gate
 - Valid binary outputs shown; no `U` unknown values in the current screenshot
 
-The screenshot is supplied in the conversation; the actual image file still needs to be committed as a repository asset to render directly on GitHub.
+The actual screenshot image still needs to be committed as a repository asset to render directly on GitHub.
 
 ![Derived logic gates layout reference](images/derived-gates-layout.svg)
 
@@ -90,7 +95,7 @@ The screenshot is supplied in the conversation; the actual image file still need
 - [x] Test all four input combinations for each two-input gate.
 - [x] Verify outputs against all truth tables.
 - [x] Confirm no unresolved `U` outputs in the latest screenshot.
-- [ ] Save and upload the native Logisim project file (`.circ`).
+- [x] Save and upload the native Logisim project file (`.circ`).
 - [ ] Upload the actual screenshot image to GitHub.
 
 ## Key Learnings
