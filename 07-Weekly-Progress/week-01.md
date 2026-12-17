@@ -11,7 +11,7 @@
 - [x] Build the original Boolean expression in Logisim
 - [x] Verify all four truth-table combinations for Experiment 03
 - [ ] Add actual screenshots as GitHub repository assets
-- [ ] Save and upload the native Logisim circuit file for Experiment 03
+- [x] Save and upload the native Logisim circuit file for Experiment 03
 
 ## Concepts Studied
 - Digital logic values 0 and 1
@@ -42,7 +42,7 @@ The original expression was built using two AND gates and one OR gate. The user 
 | 1 | 0 | 1 | Correct |
 | 1 | 1 | 1 | Correct |
 
-The latest screenshot shows A=1, B=0; intermediate outputs are 1 and 0, and the final OR output is 1, as expected. The screenshot image itself still needs to be uploaded as a GitHub asset. The native circuit file for Experiment 03 is not yet uploaded.
+The latest screenshot shows A=1, B=0; intermediate outputs are 1 and 0, and the final OR output is 1, as expected. The native circuit file is now uploaded: [Week3-Boolean-Simplification.circ](../01-Digital-Electronics/03-Boolean-Algebra/Week3-Boolean-Simplification.circ). The screenshot image itself still needs to be added as a GitHub asset.
 
 ## Challenges and Debugging
 - The Clock Source Selection popup appeared earlier while trying to toggle inputs. This was resolved by using the Poke Tool and clicking input pins directly.
@@ -59,6 +59,6 @@ The latest screenshot shows A=1, B=0; intermediate outputs are 1 and 0, and the 
 **Basic and derived gate practice, truth-table verification, and Boolean expression simplification completed.**
 
 ## Next Session
-- [ ] Save and upload the native Experiment 03 Logisim circuit file
+- [x] Save and upload the native Experiment 03 Logisim circuit file
 - [ ] Upload the actual screenshots for Experiments 02 and 03
 - [ ] Begin half-adder design using XOR and AND gates
