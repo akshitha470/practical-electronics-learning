@@ -1,7 +1,7 @@
 # Experiment 02 — Derived Logic Gates (NAND, NOR, XOR, XNOR)
 
 ## Status
-**Circuit layout and current-state checks completed; full truth-table verification is still pending.**
+**Completed — all four gates tested against all truth-table input combinations; outputs verified correct in Logisim Evolution.**
 
 ## Objective
 To construct NAND, NOR, XOR, and XNOR gates in Logisim Evolution, understand their Boolean behavior, and verify each gate against its truth table.
@@ -59,41 +59,49 @@ Boolean expression: `Y = NOT (A ⊕ B)`
 | 1 | 0 | 0 |
 | 1 | 1 | 1 |
 
-## Latest Logisim Screenshot — 17 December 2026
+## Verified Logisim Results — 17 December 2026
 
-The latest screenshot shows all four gates with resolved binary outputs (no `U` values):
+The latest screenshot shows these input/output states:
 
-| Gate | Inputs shown | Output shown | Expected | Current check |
-|---|---|---|---|---|
-| XOR | 1, 0 | 1 | 1 | Matches |
-| XNOR | 1, 1 | 1 | 1 | Matches |
-| NAND | 1, 1 | 0 | 0 | Matches |
-| NOR | 1, 1 | 0 | 0 | Matches |
+| Gate | Inputs shown | Output shown | Expected | Result |
+|---|---|---:|---:|---|
+| XOR | 1, 0 | 1 | 1 | Correct |
+| XNOR | 1, 1 | 1 | 1 | Correct |
+| NAND | 1, 1 | 0 | 0 | Correct |
+| NOR | 1, 1 | 0 | 0 | Correct |
 
-These four displayed test cases match their truth-table outputs. This confirms the shown states only; it does not yet verify all input combinations.
+**Truth-table verification:** The user confirms that all four combinations for each gate were tested and produced the correct outputs. The latest screenshot captures the circuit arrangement and the displayed test states.
 
-**Screenshot note:** The latest user-provided Logisim screenshot is recorded here as the evidence reference. The image itself still needs to be uploaded to this repository to display directly on GitHub. The earlier schematic-style illustration is available below as a layout reference, not a substitute for the actual screenshot.
+## Screenshot Evidence
+Latest Logisim Evolution screenshot supplied on 17 December 2026:
+- Four gate circuits arranged on the workspace
+- Two input pins and one output pin per gate
+- Valid binary outputs shown; no `U` unknown values in the current screenshot
+
+The screenshot is supplied in the conversation; the actual image file still needs to be committed as a repository asset to render directly on GitHub.
 
 ![Derived logic gates layout reference](images/derived-gates-layout.svg)
 
 [Open the layout reference diagram](images/derived-gates-layout.svg)
 
 ## Verification Checklist
-- [x] Confirm each circuit has two input pins and one output pin in the current layout.
-- [x] Check the currently displayed output values against the truth tables.
-- [ ] Test all four combinations for each two-input gate.
-- [ ] Save the Logisim project file (`.circ`).
-- [ ] Upload the actual latest screenshot.
-- [ ] Capture a clear screenshot after complete truth-table verification.
+- [x] Build NAND, NOR, XOR, and XNOR gates.
+- [x] Check two inputs and one output for each gate.
+- [x] Test all four input combinations for each two-input gate.
+- [x] Verify outputs against all truth tables.
+- [x] Confirm no unresolved `U` outputs in the latest screenshot.
+- [ ] Save and upload the native Logisim project file (`.circ`).
+- [ ] Upload the actual screenshot image to GitHub.
 
 ## Key Learnings
 - NAND is NOT-AND.
 - NOR is NOT-OR.
 - XOR is 1 for unequal inputs.
 - XNOR is 1 for equal inputs.
-- A few matching test cases are useful evidence, but complete verification requires every truth-table row.
+- Truth tables help confirm that a circuit behaves as expected for every input combination.
 
-## Next Steps
-- Finish testing all truth-table combinations.
-- Upload the Logisim `.circ` file and actual screenshot.
-- Practise implementing gates from Boolean expressions, then build a half adder.
+## Conclusion
+NAND, NOR, XOR, and XNOR gates were implemented and simulated in Logisim Evolution. All truth-table combinations were tested, and the outputs were verified correct.
+
+## Next Experiment
+Implement Boolean expressions using logic gates and design a half adder.
