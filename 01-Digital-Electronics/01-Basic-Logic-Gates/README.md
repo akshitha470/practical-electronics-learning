@@ -7,7 +7,7 @@
 To understand and simulate the three basic logic gates — AND, OR, and NOT — and verify their outputs for all possible input combinations.
 
 ## Software
-- Logisim Evolution
+- Logisim Evolution v5.1.0
 
 ## Concepts and Truth Tables
 
@@ -45,8 +45,16 @@ Boolean expression: `Y = NOT A` (also written as `Ā`)
 | 0 | 1 |
 | 1 | 0 |
 
+## Simulation Evidence
+
+The following evidence sheet contains the three Logisim Evolution screenshots shared for this experiment.
+
+![Logisim Evolution simulation screenshots for AND, OR, and NOT gates](images/logic-gates-simulation-evidence.webp)
+
+[Open the simulation evidence image](images/logic-gates-simulation-evidence.webp)
+
 ## Verification
-The gates were implemented and tested in Logisim Evolution. Their outputs were checked against the truth tables above.
+The gates were implemented and tested in Logisim Evolution. The displayed outputs in the screenshots are consistent with the selected input combinations and the truth tables above.
 
 ## Key Learnings
 - Digital logic uses binary values 0 and 1.
@@ -54,9 +62,6 @@ The gates were implemented and tested in Logisim Evolution. Their outputs were c
 - OR requires at least one input to be 1 for the output to be 1.
 - NOT inverts the input.
 - Truth tables help verify the behavior of logic circuits.
-
-## Evidence
-Circuit files and simulation screenshots can be added here as supporting evidence when available.
 
 ## Next Steps
 - Practise NAND, NOR, XOR, and XNOR gates.
