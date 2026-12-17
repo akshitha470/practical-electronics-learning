@@ -4,36 +4,47 @@
 - [x] Open and use Logisim Evolution v5.1.0
 - [x] Build basic AND, OR, and NOT gates
 - [x] Place NAND, NOR, XOR, and XNOR gates in a Logisim workspace
+- [x] Check the currently displayed output values against gate truth tables
 - [ ] Verify every two-input gate with all four truth-table combinations
-- [ ] Save the final Logisim circuit file (`.circ`) and capture verified screenshots
+- [ ] Save the final Logisim circuit file (`.circ`) and upload the actual screenshot
 
 ## Concepts Studied
 - Digital logic values 0 and 1
 - Basic logic-gate behavior and truth tables
 - Derived gates: NAND, NOR, XOR, and XNOR
 - Manual input toggling and simulation observations
+- Debugging undefined outputs and checking wire/pin connections
 
-## Experiments Completed
-- AND, OR, NOT gate practice — documented in [Experiment 01](../01-Digital-Electronics/01-Basic-Logic-Gates/README.md)
-- Derived gate layout — [Experiment 02](../01-Digital-Electronics/02-Derived-Logic-Gates/README.md)
+## Experiments
+- AND, OR, NOT gate practice — [Experiment 01](../01-Digital-Electronics/01-Basic-Logic-Gates/README.md)
+- NAND, NOR, XOR, XNOR — [Experiment 02](../01-Digital-Electronics/02-Derived-Logic-Gates/README.md)
 
-## Evidence
-- [Derived-gates layout diagram based on the Logisim screenshot](../01-Digital-Electronics/02-Derived-Logic-Gates/images/derived-gates-layout.svg)
-- User's Logisim Evolution screenshot dated 17 December 2026 is the basis for the recorded current circuit layout and visible values.
-- No native `.circ` file has been added yet.
+## Latest Screenshot Observation — 17 December 2026
+The latest Logisim screenshot shows these values:
+
+| Gate | Inputs | Output | Expected | Result |
+|---|---|---:|---:|---|
+| XOR | 1, 0 | 1 | 1 | Matches |
+| XNOR | 1, 1 | 1 | 1 | Matches |
+| NAND | 1, 1 | 0 | 0 | Matches |
+| NOR | 1, 1 | 0 | 0 | Matches |
+
+All four visible test cases match their expected truth-table outputs. Full testing of the remaining input combinations is still pending.
+
+The actual screenshot has been referenced in these notes, but the image itself still needs to be uploaded to GitHub to display as a repository asset. The layout SVG in Experiment 02 is an illustration/reference, not the actual screenshot. No native `.circ` file has been added yet.
 
 ## Challenges and Debugging
-- Earlier circuit work involved accidentally opening Clock Source Selection while trying to toggle inputs. This was resolved by selecting the Poke Tool and clicking input pins directly.
-- Current derived-gate screenshot shows some outputs as `U` (undefined/unknown) and some visible values that do not match the corresponding truth tables. These are documented as current states, not successful verification.
-- Need to check gate-to-pin wiring, input/output pin configuration, and simulation state, then test each truth-table row.
+- Earlier circuit work opened Clock Source Selection while trying to toggle inputs. This was resolved by using the Poke Tool and clicking input pins directly.
+- Earlier outputs displayed `U` (undefined/unknown). The latest screenshot shows valid 0/1 outputs for the current input states.
+- Continue checking gate-to-pin wiring and test every truth-table row.
 
 ## Key Learnings
-- An output display should be checked against a truth table rather than assumed correct from the gate symbol alone.
-- `U` indicates the circuit output is not currently resolved to a valid 0 or 1 in the displayed simulation.
-- Debugging and recording incomplete verification are part of the learning process.
+- An output display must be checked against a truth table.
+- `U` indicates an unresolved/unknown output in the current simulation.
+- Matching a single input combination is not complete verification; test all combinations.
 
-## Next Week / Next Session
-- [ ] Debug NAND, NOR, XOR, and XNOR output states
-- [ ] Verify all truth-table rows
+## Next Session
+- [ ] Verify all truth-table rows for NAND, NOR, XOR, and XNOR
 - [ ] Save and upload the Logisim `.circ` project
-- [ ] Move to Boolean expressions and a half adder only after the gates are verified
+- [ ] Upload the actual latest screenshot to GitHub
+- [ ] Move to Boolean expressions and a half adder after complete gate verification
