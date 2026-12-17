@@ -16,6 +16,7 @@ My learning focus areas are **Digital Electronics, Embedded Systems & IoT, PCB D
 ## Current Progress
 
 - **Digital Electronics:** Completed AND, OR, and NOT gate practice in Logisim Evolution. [View the experiment notes](01-Digital-Electronics/01-Basic-Logic-Gates/README.md).
+- **Digital Electronics — next experiment:** NAND, NOR, XOR, and XNOR gate circuits are laid out in Logisim Evolution. Their current displayed states are documented, and full truth-table verification is still in progress. [View Experiment 02](01-Digital-Electronics/02-Derived-Logic-Gates/README.md).
 - Other roadmap exercises remain planned until completed and documented.
 
 ## Repository Structure
@@ -24,6 +25,8 @@ My learning focus areas are **Digital Electronics, Embedded Systems & IoT, PCB D
 practical-electronics-learning/
 ├── README.md
 ├── 01-Digital-Electronics/
+│   ├── 01-Basic-Logic-Gates/
+│   └── 02-Derived-Logic-Gates/
 ├── 02-Embedded-Systems-IoT/
 ├── 03-PCB-Design/
 ├── 04-VLSI-Chip-Design/
