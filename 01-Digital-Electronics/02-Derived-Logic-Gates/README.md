@@ -1,7 +1,7 @@
 # Experiment 02 — Derived Logic Gates (NAND, NOR, XOR, XNOR)
 
 ## Status
-**In progress — circuits placed in Logisim Evolution; full truth-table verification is pending.**
+**Circuit layout and current-state checks completed; full truth-table verification is still pending.**
 
 ## Objective
 To construct NAND, NOR, XOR, and XNOR gates in Logisim Evolution, understand their Boolean behavior, and verify each gate against its truth table.
@@ -53,45 +53,47 @@ XNOR is the inversion of XOR. It produces 1 when the inputs are the same.
 Boolean expression: `Y = NOT (A ⊕ B)`
 
 | A | B | Y |
-|---:|------:|---:|
+|---:|---:|---:|
 | 0 | 0 | 1 |
 | 0 | 1 | 0 |
 | 1 | 0 | 0 |
 | 1 | 1 | 1 |
 
-## Current Circuit Layout Evidence
+## Latest Logisim Screenshot — 17 December 2026
 
-![Derived logic gates layout recreated from the Logisim Evolution screenshot](images/derived-gates-layout.svg)
+The latest screenshot shows all four gates with resolved binary outputs (no `U` values):
 
-[Open the derived-gates layout diagram](images/derived-gates-layout.svg)
+| Gate | Inputs shown | Output shown | Expected | Current check |
+|---|---|---|---|---|
+| XOR | 1, 0 | 1 | 1 | Matches |
+| XNOR | 1, 1 | 1 | 1 | Matches |
+| NAND | 1, 1 | 0 | 0 | Matches |
+| NOR | 1, 1 | 0 | 0 | Matches |
 
-The screenshot supplied on 17 December 2026 shows these current input/output states:
+These four displayed test cases match their truth-table outputs. This confirms the shown states only; it does not yet verify all input combinations.
 
-| Gate | Inputs shown | Output shown | Note |
-|---|---|---|---|
-| XOR | 1, 0 | 0 | Displayed output does not match the XOR truth table; debug and retest |
-| XNOR | 1, 1 | U | U is undefined/unknown in the screenshot; debug and retest |
-| NAND | 0, 0 | U | U is undefined/unknown in the screenshot; debug and retest |
-| NOR | 1, 1 | 1 | Displayed output does not match the NOR truth table; debug and retest |
+**Screenshot note:** The latest user-provided Logisim screenshot is recorded here as the evidence reference. The image itself still needs to be uploaded to this repository to display directly on GitHub. The earlier schematic-style illustration is available below as a layout reference, not a substitute for the actual screenshot.
 
-**Important:** The screenshot documents the circuit layout and visible states only. It does not establish that the gates are fully wired, configured, or verified. Recheck input/output pin types, wire endpoints, and simulation mode. Test all four input combinations for every two-input gate and record the actual output.
+![Derived logic gates layout reference](images/derived-gates-layout.svg)
+
+[Open the layout reference diagram](images/derived-gates-layout.svg)
 
 ## Verification Checklist
-- [ ] Confirm each circuit has two input pins and one output pin.
-- [ ] Check that each input connects to a separate gate input.
-- [ ] Check that the gate output is connected to an output pin.
-- [ ] Test all four combinations against each truth table.
+- [x] Confirm each circuit has two input pins and one output pin in the current layout.
+- [x] Check the currently displayed output values against the truth tables.
+- [ ] Test all four combinations for each two-input gate.
 - [ ] Save the Logisim project file (`.circ`).
-- [ ] Capture a clear screenshot after successful verification.
+- [ ] Upload the actual latest screenshot.
+- [ ] Capture a clear screenshot after complete truth-table verification.
 
 ## Key Learnings
 - NAND is NOT-AND.
 - NOR is NOT-OR.
 - XOR is 1 for unequal inputs.
 - XNOR is 1 for equal inputs.
-- Simulation outputs must be checked against truth tables; an image of a circuit alone is not proof of correct operation.
+- A few matching test cases are useful evidence, but complete verification requires every truth-table row.
 
 ## Next Steps
-- Debug the current displayed states and complete truth-table verification.
-- Practise building these functions using only AND, OR, and NOT gates.
-- Move on to Boolean expressions and a half adder after verification.
+- Finish testing all truth-table combinations.
+- Upload the Logisim `.circ` file and actual screenshot.
+- Practise implementing gates from Boolean expressions, then build a half adder.
