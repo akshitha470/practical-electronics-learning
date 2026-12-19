@@ -2,6 +2,10 @@
 
 This folder tracks learning consistently and honestly. Add one Markdown file per week, for example `week-01.md`.
 
+## Completed Logs
+- [Week 01 — Digital Logic Foundations](week-01.md)
+- [Week 04 — Full Adder](week-04.md) — all eight input combinations verified in Logisim Evolution.
+
 ## Weekly Log Template
 Copy this into a new weekly file:
 
