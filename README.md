@@ -17,7 +17,8 @@ My learning focus areas are **Digital Electronics, Embedded Systems & IoT, PCB D
 
 - **Digital Electronics:** Basic gates, derived gates, Boolean simplification, and Half Adder completed and documented.
 - **Full Adder:** Built and simulated in Logisim Evolution; all eight A/B/Cin combinations verified against the Sum and Cout truth table. [View Full Adder experiment](01-Digital-Electronics/05-Full-Adder/README.md).
-- **Next:** Build a 4-bit ripple-carry adder by cascading four Full Adder stages.
+- **4-bit Ripple-Carry Adder:** Cascaded four Full Adder stages in Logisim Evolution; simulation inputs and outputs were verified. [View the experiment](01-Digital-Electronics/06-Ripple-Carry-Adder/README.md).
+- **Next:** Build and verify a 4-bit binary subtractor.
 
 ## Repository Structure
 
