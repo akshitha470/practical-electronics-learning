@@ -1,10 +1,11 @@
 # Weekly Progress
 
-This folder tracks learning consistently and honestly. Add one Markdown file per week, for example `week-01.md`.
+This folder tracks learning consistently and honestly. Add one Markdown file per week.
 
 ## Completed Logs
 - [Week 01 — Digital Logic Foundations](week-01.md)
 - [Week 04 — Full Adder](week-04.md) — all eight input combinations verified in Logisim Evolution.
+- [Week 05 — 4-Bit Ripple-Carry Adder](week-05.md) — four Full Adder stages cascaded; simulation outputs verified.
 
 ## Weekly Log Template
 Copy this into a new weekly file:
