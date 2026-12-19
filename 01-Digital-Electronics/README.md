@@ -22,7 +22,7 @@ This section records my digital logic concepts, circuit simulations, observation
 | [Boolean algebra and simplification](03-Boolean-Algebra/README.md) | Practised Boolean identities and checked all simplified circuit outputs | Completed |
 | [Half Adder](04-Half-Adder/README.md) | Built XOR Sum and AND Carry circuit; tested all four input combinations | Completed |
 | [Full Adder](05-Full-Adder/README.md) | Built a 1-bit Full Adder and verified all 8 input combinations for Sum and Cout | Completed |
-| 4-bit ripple-carry adder | Connect four Full Adder stages and test inputs | Planned |
+| [4-bit Ripple-Carry Adder](06-Ripple-Carry-Adder/README.md) | Cascaded four Full Adder stages and verified simulation outputs | Completed |
 | Multiplexer | Implement and test a 4:1 MUX | Planned |
 | Counters | Design and simulate a simple counter | Planned |
 | Traffic-light controller | Model a simple FSM | Planned |
