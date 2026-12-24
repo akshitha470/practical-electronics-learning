@@ -6,6 +6,7 @@ This folder tracks learning consistently and honestly. Add one Markdown file per
 - [Week 01 — Digital Logic Foundations](week-01.md)
 - [Week 04 — Full Adder](week-04.md) — all eight input combinations verified in Logisim Evolution.
 - [Week 05 — 4-Bit Ripple-Carry Adder](week-05.md) — four Full Adder stages cascaded; simulation outputs verified.
+- [Week 06 — 1-Bit Full Subtractor](week-06.md) — built and tested all eight input combinations; Difference and Borrow outputs verified.
 
 ## Weekly Log Template
 Copy this into a new weekly file:
