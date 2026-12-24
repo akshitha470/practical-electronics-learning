@@ -8,7 +8,7 @@ My learning focus areas are **Digital Electronics, Embedded Systems & IoT, PCB D
 
 | Area | What I am learning | Main tools |
 |---|---|---|
-| [01 - Digital Electronics](01-Digital-Electronics/README.md) | Logic gates, Boolean algebra, adders, multiplexers, flip-flops, counters, and FSMs | Logisim Evolution |
+| [01 - Digital Electronics](01-Digital-Electronics/README.md) | Logic gates, Boolean algebra, adders, subtractors, multiplexers, flip-flops, counters, and FSMs | Logisim Evolution |
 | [02 - Embedded Systems & IoT](02-Embedded-Systems-IoT/README.md) | Microcontrollers, GPIO, sensors, displays, communication protocols, and IoT | Wokwi, Arduino IDE |
 | [03 - PCB Design](03-PCB-Design/README.md) | Schematics, footprints, PCB layout, routing, ERC, DRC, and Gerber files | KiCad |
 | [04 - VLSI & Chip Design](04-VLSI-Chip-Design/README.md) | Verilog, testbenches, simulation, synthesis, and digital design flow | EDA Playground, Icarus Verilog, GTKWave |
@@ -18,6 +18,7 @@ My learning focus areas are **Digital Electronics, Embedded Systems & IoT, PCB D
 - **Digital Electronics:** Basic gates, derived gates, Boolean simplification, and Half Adder completed and documented.
 - **Full Adder:** Built and simulated in Logisim Evolution; all eight A/B/Cin combinations verified against the Sum and Cout truth table. [View Full Adder experiment](01-Digital-Electronics/05-Full-Adder/README.md).
 - **4-bit Ripple-Carry Adder:** Cascaded four Full Adder stages in Logisim Evolution; simulation inputs and outputs were verified. [View the experiment](01-Digital-Electronics/06-Ripple-Carry-Adder/README.md).
+- **1-bit Full Subtractor:** Built and tested in Logisim Evolution; all eight input combinations were verified for Difference and Borrow-out. [View the experiment](01-Digital-Electronics/07-Full-Subtractor/README.md).
 - **Next:** Build and verify a 4-bit binary subtractor.
 
 ## Repository Structure
@@ -30,7 +31,9 @@ practical-electronics-learning/
 │   ├── 02-Derived-Logic-Gates/
 │   ├── 03-Boolean-Algebra/
 │   ├── 04-Half-Adder/
-│   └── 05-Full-Adder/
+│   ├── 05-Full-Adder/
+│   ├── 06-Ripple-Carry-Adder/
+│   └── 07-Full-Subtractor/
 ├── 02-Embedded-Systems-IoT/
 ├── 03-PCB-Design/
 ├── 04-VLSI-Chip-Design/
@@ -44,7 +47,7 @@ Each topic folder will contain experiment notes, circuit or schematic files, sou
 ## Featured Projects
 
 Project work will be added as it is completed. Planned projects include:
-- Digital logic design: adders, counters, and a traffic-light controller.
+- Digital logic design: adders, subtractors, counters, and a traffic-light controller.
 - Embedded and IoT: sensor monitoring and an ESP32-based monitoring prototype.
 - PCB design: a sensor-interface PCB.
 - VLSI: a 4-bit ALU and finite-state-machine designs.
