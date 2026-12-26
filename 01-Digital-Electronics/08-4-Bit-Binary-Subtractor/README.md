@@ -38,7 +38,8 @@ Each full subtractor stage processes one bit of A, the corresponding bit of B, a
 | 0001 | 0011 | 1110 | 1 |
 
 ## Verification
-The circuit was tested in Logisim Evolution using the test cases above. The displayed difference and final borrow matched the expected outputs.
+The circuit was tested in Logisim Evolution using the test cases above. The displayed difference and final borrow matched the expected outputs.<img width="960" height="600" alt="Screenshot 2026-12-24 215723" src="https://github.com/user-attachments/assets/81dd68ad-cd80-4397-9a4d-1d023269843f" />
+
 
 ## Software
 Logisim Evolution
